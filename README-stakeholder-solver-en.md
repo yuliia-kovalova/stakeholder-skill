@@ -79,6 +79,6 @@ The tool may detect a hidden second problem alongside the primary one:
 
 ## Context
 
-This tool is built on the lecture [Stakeholder Management for Designers](https://www.figma.com/deck/xFZApfIqcbtmpa4YDfc23Z) by Yuliia Kovalova, Product Design Lead at SmartBear.
+This tool is built on the lecture [Stakeholder Management for Designers](https://www.figma.com/slides/xFZApfIqcbtmpa4YDfc23Z) by Yuliia Kovalova, Product Design Lead at SmartBear.
 
 **The core idea from the lecture:** a designer's impact = quality of work × ability to move it through the organisation. The second part of that equation is usually the bottleneck.
